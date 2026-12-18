@@ -1,16 +1,22 @@
 ![DeltaWerks Xenarium, a living alien aquarium for Windows. A real view of Halo Rift beside the creature catalog, switchable environments, habitat editor, lighting, sound and screen saver features. 100% free and in active development.](Xenarium-header.jpg)
 
-[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch 40 seconds in Halo Rift](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.15.0/Xenarium-Halo-Rift.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
+[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch the Veil Strider](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.16.0/Xenarium-Veil-Strider.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
 
 **Xenarium is 100% free and will stay free.** There’s nothing to buy. No account, subscription or installer required.
 
 In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand below them, Pip gathers stones, builds sculptures and sometimes falls asleep beside his work. Move a stone and watch what he does next.
 
+### Meet the Veil Strider
+
+Look through the arch in a fresh **Halo Rift**. Wisp walks high above the rocks on eight translucent legs, pausing in the shadows as fish pass overhead. Watch for the faint light that travels through its joints.
+
+Already have an aquarium? Press **G → Species**, choose **Veil Strider**, then **Add to tank**. Use **Watch** on the resident’s page for a closer look. Click or press **Esc** to return.
+
 ## Choose your environment
 
 Press **Tab** and choose an environment in **Controls**. Each has its own residents, Reserve, scenery, lighting and water speed.
 
-- **Halo Rift** — Rose and turquoise light passes through coiled colonies above a violet seabed. Watch Rune gather stones beneath a basalt arch.
+- **[Halo Rift](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.15.0/Xenarium-Halo-Rift.mp4)** — Rose and turquoise light passes through coiled colonies above a violet seabed. Watch Rune gather stones beneath a basalt arch.
 - **[Open Reef](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.14.1/Xenarium-Open-Reef.mp4)** — Follow a sailfin into deep water or settle in beside Pip’s tide shell.
 - **Glass Tank** — A shallower aquarium with a visible back wall and a clear patch of sand for Nori.
 
@@ -37,7 +43,7 @@ Xenarium runs on 64-bit Windows PCs with modern 3D graphics and .NET Framework 4
 | **Tab** | Show or hide the panel |
 | **G** | Open Lifeforms |
 | **H** | Open Habitat |
-| **W** | Follow the reef mason with the panel closed |
+| **W** | Follow the reef mason, or a strider if there’s no mason |
 | **M** | Mute or restore water ambience |
 | **F11** | Switch between a window and full screen |
 
@@ -45,11 +51,14 @@ Xenarium runs on 64-bit Windows PCs with modern 3D graphics and .NET Framework 4
 
 Open the same **Xenarium.exe** each time. It checks GitHub for a newer aquarium, verifies DeltaWerks’ update signature and download checksum, and opens the new version automatically. Choose **Open current version** to skip a download. If the network is unavailable, the local aquarium still opens.
 
-Close the aquarium. Select **Xenarium.exe** beside **Read me.txt** in the extracted folder, hold **Shift**, then press **Enter**. Keep holding Shift until **Windows options** appears. Only the outer launcher shows this menu. The file inside **versions** runs the aquarium directly.
+Press **Tab → Controls** and scroll down to **Windows**.
 
-Choose **Add desktop icon** or **Set up screen saver**. To change automatic checks, choose **Save and open** after changing the checkbox. For an offline first launch, create an empty file named `offline.txt` beside the launcher before opening it.
+- **Add desktop icon** creates a shortcut to the launcher, so it still checks for updates.
+- **Set up screen saver** opens Windows Screen Saver Settings. Select **Xenarium**, choose your wait time, review the sign-in option and click **Apply**. Exit the aquarium before testing the screen saver. It quietly shows your last selected environment offline and leaves your saves unchanged.
 
-The optional shortcuts and screen saver are set up for your Windows user. Keep the extracted folder in place. In Windows Screen Saver Settings, select **Xenarium**, choose your wait time, review the sign-in option and click **Apply**. The screen saver quietly shows your last selected environment, works offline and leaves your saved aquarium unchanged.
+Both actions are optional and add Start menu shortcuts for your Windows user. Keep the folder in place. If you upgraded from an earlier release, the aquarium runs its bundled Windows setup tool from this folder when you choose either action.
+
+To change update checks, close the aquarium. Select **Xenarium.exe** beside **Read me.txt**, hold **Shift** and press **Enter**. Change the checkbox in Windows options and choose **Save and open**. For an offline first launch, create an empty file named `offline.txt` beside the launcher.
 
 ## Check the download
 
@@ -62,12 +71,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Xenarium-Windows-x64.zip
 A match confirms your copy is identical to the uploaded ZIP. To check for malware, right-click the ZIP and the extracted folder and choose **Show more options → Scan with Microsoft Defender**, or use your own antivirus. [Windows scanning instructions](https://support.microsoft.com/en-gb/windows/experience/scan-an-item-with-windows-security)
 
 <details>
-<summary>Checks for Xenarium 0.15.0 for Windows</summary>
+<summary>Checks for Xenarium 0.16.0 for Windows</summary>
 
-DeltaWerks scanned both the [0.15.0 ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.15.0) and its extracted files locally with Microsoft Defender (security intelligence 1.467.57.0). Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
+DeltaWerks scanned both the [0.16.0 ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.16.0) and its extracted files locally with Microsoft Defender (security intelligence 1.467.57.0). Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
 
 ```text
-e89dad02485d6d350dcbd9ab4c1e0a48eb2a9345c781c9597a0770ceef6c378b
+d934ed9d72087c9a329c199a819b3623c5a2189dc6c45992e80d45da5d77a21e
 ```
 
 </details>
