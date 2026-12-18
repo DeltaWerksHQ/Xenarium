@@ -1,16 +1,15 @@
 DeltaWerks Xenarium
-End-user license for the Windows preview
+End-user license for Windows
 
 Copyright © 2026 DeltaWerks. All rights reserved.
 
-You may download the free edition from DeltaWerks, install it on devices
-you own or manage, and run and display the aquarium at home, at work or
-in a public space. You may keep backup copies for your own use. You may
-share screenshots, recordings and links to the official download page.
+Xenarium is free and will remain free. You may download the application
+from DeltaWerks, install it on devices you own or manage, and run and
+display the aquarium at home, at work or in a public space. You may keep
+backup copies for your own use. You may share screenshots, recordings
+and links to the official download page.
 
-If you obtain optional content from DeltaWerks, you may use it in
-Xenarium under these same terms unless its purchase terms say otherwise.
-No purchase is necessary to use the free edition.
+No purchase or subscription is required to use Xenarium.
 
 DeltaWerks retains the rights to its original software and artwork.
 Except where applicable law permits it or DeltaWerks gives written
@@ -23,7 +22,7 @@ Third-party components remain under their own terms. Nothing here limits
 the rights those licenses give you. See Third-party.txt, Godot-licenses.txt
 and Font-licenses.txt in the version folder.
 
-This preview is provided as is, without warranties to the extent the law
+The application is provided as is, without warranties to the extent the law
 allows. Nothing here excludes mandatory consumer rights.
 
 Official downloads

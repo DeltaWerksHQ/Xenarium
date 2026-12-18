@@ -1,8 +1,8 @@
-![DeltaWerks Xenarium — a living alien aquarium for Windows. Free preview in active development. Creatures remember gestures and build with stones. Customize two starter tanks or enjoy the screen saver.](Xenarium-header.jpg)
+![DeltaWerks Xenarium, a living alien aquarium for Windows. A real view of Open Reef beside the creature catalog, environments, habitat editor, lighting, sound and screen saver features. 100% free and in active development.](Xenarium-header.jpg)
 
-[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch 36 seconds of the reef](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.14.0/Xenarium-preview.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
+[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch 40 seconds in Open Reef](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.14.1/Xenarium-Open-Reef.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
 
-**Free Windows preview.** No installer, subscription or account required.
+**Xenarium is 100% free and will stay free.** There’s nothing to buy. No account, subscription or installer required.
 
 In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand below them, Pip gathers stones, builds sculptures and sometimes falls asleep beside his work. Move a stone and watch what he does next.
 
@@ -11,9 +11,9 @@ In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember
 - **Meet the residents.** Open Reef and Glass Tank each come furnished with a named cast. Switch tanks in **Controls**. Each keeps its own layout and residents.
 - **Make your own aquarium.** Press **H** for Habitat, then choose **Blank slate → Apply**. This clears the scenery in that tank and moves everyone to **Reserve** with their names and memories intact. Place scenery by hand or use **Auto-place** with your basket. Press **G** for Lifeforms to bring a favorite back or add and name a new resident.
 
-![In-app view of a sailfin swimming above Pip and his tide shell in Open Reef](Xenarium.jpg)
+![Open Reef in twilight, with two sailfins, a Halo Drifter and Pip beside his shell](Xenarium.jpg)
 
-*Open Reef in the app. The header is concept artwork.*
+*Open Reef at twilight. Both images were captured in Xenarium 0.14.1 for Windows.*
 
 **In development** — We’re refining the way residents interact and exploring new kinds of reef crawlers. Pip and Nori are the reef masons you can meet today.
 
@@ -23,7 +23,7 @@ In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember
 2. Open the **Xenarium** folder and double-click **Xenarium.exe** beside **Read me.txt**. Keep the folder together.
 3. Press **Tab** for the controls. Try **Lifeforms** to meet the residents or **Habitat** to rearrange the reef.
 
-This preview is for 64-bit Windows PCs with modern 3D graphics and .NET Framework 4.8. The Windows executables do not carry a publisher certificate yet. Windows may show an unfamiliar publisher warning. Keep your security protections on. [Check the download](#check-the-download) before opening if you have any concerns.
+Xenarium runs on 64-bit Windows PCs with modern 3D graphics and .NET Framework 4.8. The Windows executables do not carry a publisher certificate yet. Windows may show an unfamiliar publisher warning. Keep your security protections on. [Check the download](#check-the-download) before opening if you have any concerns.
 
 | Key | In the aquarium |
 | --- | --- |
@@ -53,12 +53,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Xenarium-Windows-x64.zip
 A match confirms your copy is identical to the uploaded ZIP. To check for malware, right-click the ZIP and the extracted folder and choose **Show more options → Scan with Microsoft Defender**, or use your own antivirus. [Windows scanning instructions](https://support.microsoft.com/en-gb/windows/experience/scan-an-item-with-windows-security)
 
 <details>
-<summary>Checks for the 0.14.0 Windows preview</summary>
+<summary>Checks for Xenarium 0.14.1 for Windows</summary>
 
-DeltaWerks downloaded the [published ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.14.0), matched its SHA-256 to GitHub’s digest and scanned both the archive and the extracted folder locally with Microsoft Defender (security intelligence 1.467.57.0). Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
+DeltaWerks scanned both the [0.14.1 ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.14.1) and its extracted files locally with Microsoft Defender (security intelligence 1.467.57.0). Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
 
 ```text
-7efb8f2d5aaaad84f9407b984f2933eb837c78e9c26facfbc6835793f53d88c5
+4e4cefb99a7df06f18e841366f0ad0a82f2759a3f327aedb8fff3224a97fd171
 ```
 
 </details>
