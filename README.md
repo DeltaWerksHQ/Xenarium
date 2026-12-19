@@ -1,12 +1,18 @@
 ![DeltaWerks Xenarium, a living alien aquarium for Windows. A real view of Halo Rift beside the creature catalog, switchable environments, habitat editor, lighting, sound and screen saver features. 100% free and in active development.](Xenarium-header.jpg)
 
-[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch Wisp inspect Rune’s work](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.18.0/Xenarium-Curiosity.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
+[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch Shared Discoveries · 25 seconds](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.20.0/Xenarium-Shared-Discoveries.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
 
 **Xenarium is 100% free and will stay free.** There’s nothing to buy. No account, subscription or installer required.
 
 In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand below them, Pip gathers stones, builds sculptures and sometimes falls asleep beside his work. Move a stone and watch what he does next.
 
-### Living Routines · New in 0.19.0
+### Shared Discoveries · New in 0.20.0
+
+Look under the arch in **Halo Rift**. Wisp can raise a foreleg and send a ripple of light toward a passing sailfin. Watch for the sailfin to answer, dip its nose and pause over the same piece of sea glass. A busy neighbor might swim right past.
+
+Sailfins can also show each other a favorite landmark or swim side by side. Try moving a plant in **Habitat** and choosing **Apply**. After a shared visit, press **G → Residents** and compare the two **Living history** entries to see who showed whom.
+
+### Living Routines
 
 [See Wisp light up beneath the arch](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.19.0/Xenarium-Neighbors.png). In this Halo Rift aquarium, Wisp and Rune had met 15 times and learned where to find each other. Press **G → Residents**, pick a neighbor and open **Living history** when it appears. Each resident remembers up to four recent milestones.
 
@@ -14,7 +20,7 @@ Give a reef mason six flat stones and see what takes shape. Some favor matching 
 
 Try moving a plant in **Habitat** and choosing **Apply**. Someone may stop for a closer look. Each resident has its own active hours, influenced by your PC’s local clock.
 
-### Social Intelligence
+### [Social Intelligence](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.18.0/Xenarium-Curiosity.mp4)
 
 In Halo Rift, watch Wisp take a closer look at a stone Rune has just set down. A startled resident can catch a neighbor’s attention, too. See who pauses a moment later.
 
@@ -89,12 +95,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Xenarium-Windows-x64.zip
 A match confirms your copy is identical to the uploaded ZIP. To check for malware, right-click the ZIP and the extracted folder and choose **Show more options → Scan with Microsoft Defender**, or use your own antivirus. [Windows scanning instructions](https://support.microsoft.com/en-gb/windows/experience/scan-an-item-with-windows-security)
 
 <details>
-<summary>Checks for Xenarium 0.19.0 for Windows</summary>
+<summary>Checks for Xenarium 0.20.0 for Windows</summary>
 
-DeltaWerks scanned both the [0.19.0 ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.19.0) and its extracted files locally with Microsoft Defender (security intelligence 1.467.65.0). Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
+DeltaWerks scanned both the [0.20.0 ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.20.0) and its extracted files locally with Microsoft Defender (security intelligence 1.467.75.0). Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
 
 ```text
-206fdccce8bd0aa45445c4acb941da43c031863985d03539a7dc01ca2e823c49
+57e94c37f1242902f0df208cdf944197233df9b17e340fd4d4d727c197da0596
 ```
 
 </details>
