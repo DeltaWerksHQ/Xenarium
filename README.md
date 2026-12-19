@@ -1,12 +1,16 @@
 ![DeltaWerks Xenarium, a living alien aquarium for Windows. A real view of Halo Rift beside the creature catalog, switchable environments, habitat editor, lighting, sound and screen saver features. 100% free and in active development.](Xenarium-header.jpg)
 
-[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch the Veil Strider](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.16.0/Xenarium-Veil-Strider.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
+[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch a greeting](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.17.0/Xenarium-Greetings.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
 
 **Xenarium is 100% free and will stay free.** There’s nothing to buy. No account, subscription or installer required.
 
 In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand below them, Pip gathers stones, builds sculptures and sometimes falls asleep beside his work. Move a stone and watch what he does next.
 
-### Meet the Veil Strider
+### A greeting on the seabed
+
+Watch for a raised claw and a wave of light running down eight legs. Reef masons and Veil Striders can spot each other through an arch, turn and exchange signals. Either one can start. After the reply, check both resident cards in **Lifeforms** to see who they remember.
+
+### [Meet the Veil Strider](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.16.0/Xenarium-Veil-Strider.mp4)
 
 Look through the arch in a fresh **Halo Rift**. Wisp walks high above the rocks on eight translucent legs, pausing in the shadows as fish pass overhead. Watch for the faint light that travels through its joints.
 
@@ -71,12 +75,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Xenarium-Windows-x64.zip
 A match confirms your copy is identical to the uploaded ZIP. To check for malware, right-click the ZIP and the extracted folder and choose **Show more options → Scan with Microsoft Defender**, or use your own antivirus. [Windows scanning instructions](https://support.microsoft.com/en-gb/windows/experience/scan-an-item-with-windows-security)
 
 <details>
-<summary>Checks for Xenarium 0.16.0 for Windows</summary>
+<summary>Checks for Xenarium 0.17.0 for Windows</summary>
 
-DeltaWerks scanned both the [0.16.0 ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.16.0) and its extracted files locally with Microsoft Defender (security intelligence 1.467.57.0). Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
+DeltaWerks scanned both the [0.17.0 ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.17.0) and its extracted files locally with Microsoft Defender (security intelligence 1.467.57.0). Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
 
 ```text
-d934ed9d72087c9a329c199a819b3623c5a2189dc6c45992e80d45da5d77a21e
+85c037adf1c262673de888fb2542af56d9448ce613a76b616d39e6fa62f7447f
 ```
 
 </details>
