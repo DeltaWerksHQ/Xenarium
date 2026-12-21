@@ -1,12 +1,18 @@
 ![DeltaWerks Xenarium, a living alien aquarium for Windows. A real view of Halo Rift beside the creature catalog, switchable environments, habitat editor, lighting, sound and screen saver features. 100% free and in active development.](Xenarium-header.jpg)
 
-[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch Reef Signals · 34 seconds](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.21.0/Xenarium-Reef-Signals.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
+[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch Individual Intelligence · 36 seconds](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.22.0/Xenarium-0.22.0.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
 
 **Xenarium is 100% free and will stay free.** There’s nothing to buy. No account, subscription or installer required.
 
 In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand below them, Pip gathers stones, builds sculptures and sometimes falls asleep beside his work. Move a stone and watch what he does next.
 
-### Reef Signals · New in 0.21.0
+### Individual Intelligence · New in 0.22.0
+
+[Follow Lyra through Halo Rift](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.22.0/Xenarium-0.22.0.mp4). About five seconds in, watch her sweep into a wide circuit. Sailfins can choose gentler lanes after a hard swim. Halo drifters remember quiet pockets of water, and a pair of scouts can slip away from a Prism shoal before regrouping.
+
+Try moving a stone in **Habitat** and choosing **Apply**. A reef mason has to spot the stone again. Wisp may climb to get a better look or return to inspect the change. Each resident makes its decisions locally on your PC.
+
+### Reef Signals
 
 In **Halo Rift**, watch for a cyan ripple across Solace’s crown. The Shimmer may fan out and pass the light from fish to fish. Sometimes the shoal calls first. [Watch Solace answer in amber](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.21.0/Xenarium-Reef-Signals.mp4) about 15 seconds into the video.
 
@@ -86,7 +92,7 @@ Open the same **Xenarium.exe** each time. It checks GitHub for a newer aquarium,
 Press **Tab → Controls** and scroll down to **Windows**.
 
 - **Add desktop icon** creates a shortcut to the launcher, so it still checks for updates.
-- **Set up screen saver** opens Windows Screen Saver Settings. Select **Xenarium**, choose your wait time, review the sign-in option and click **Apply**. Exit the aquarium before testing the screen saver. It quietly shows your last selected environment offline and leaves your saves unchanged.
+- **Set up screen saver** opens Windows Screen Saver Settings. Select **Xenarium**, choose your wait time, review the sign-in option and click **Apply**. Exit the aquarium before testing the screen saver. Version 0.22.0 shows your last selected environment on one display, runs silently offline and leaves your saves unchanged.
 
 Both actions are optional and add Start menu shortcuts for your Windows user. Keep the folder in place. If you upgraded from an earlier release, the aquarium runs its bundled Windows setup tool from this folder when you choose either action.
 
@@ -103,12 +109,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Xenarium-Windows-x64.zip
 A match confirms your copy is identical to the uploaded ZIP. To check for malware, right-click the ZIP and the extracted folder and choose **Show more options → Scan with Microsoft Defender**, or use your own antivirus. [Windows scanning instructions](https://support.microsoft.com/en-gb/windows/experience/scan-an-item-with-windows-security)
 
 <details>
-<summary>Checks for Xenarium 0.21.0 for Windows</summary>
+<summary>Checks for Xenarium 0.22.0 for Windows</summary>
 
-DeltaWerks scanned both the [0.21.0 ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.21.0) and its extracted files locally with Microsoft Defender (security intelligence 1.467.93.0). Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
+DeltaWerks scanned the extracted [0.22.0 Windows release](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.22.0) locally with Microsoft Defender. Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
 
 ```text
-6fe0bdb97426e729586eba4546a86fefd638e13ca3974b15f69c40ceb0d0244e
+1ce2230621d1f3ee156e7dd0fd657b3ea2ee3a083c8095b7879b4308bb04a5b2
 ```
 
 </details>
