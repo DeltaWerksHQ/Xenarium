@@ -1,12 +1,26 @@
 ![DeltaWerks Xenarium, a living alien aquarium for Windows. A real view of Halo Rift beside the creature catalog, switchable environments, habitat editor, lighting, sound and screen saver features. 100% free and in active development.](Xenarium-header.jpg)
 
-[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch Individual Intelligence · 36 seconds](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.22.0/Xenarium-0.22.0.mp4) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
+[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Set up multiple monitors](#beyond-the-glass) · [Release notes and checksums](https://github.com/DeltaWerksHQ/Xenarium/releases/latest)
 
 **Xenarium is 100% free and will stay free.** There’s nothing to buy. No account, subscription or installer required.
 
 In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand below them, Pip gathers stones, builds sculptures and sometimes falls asleep beside his work. Move a stone and watch what he does next.
 
-### Individual Intelligence · New in 0.22.0
+### Beyond the Glass
+
+**New in 0.23.0** · Press **Tab → Controls → Displays**. Pick a mode, choose a screen on the map and select **Apply displays**. **Single** lets you choose one screen. Tank 1 is your original aquarium.
+
+**Independent** gives each screen a separate aquarium with its own residents, memories and scenery. Click a window and press **Tab** to choose its environment. Try Glass Tank on the left, Open Reef on the ultrawide and Halo Rift on the right. The tank arrows let you swap aquariums or bring one back from a disconnected display.
+
+![Independent mode showing Glass Tank, Open Reef and Halo Rift on three simulated displays](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.23.0/Xenarium-Independent.png)
+
+**Panoramic** gives you one continuous reef with its own save. Line up the screens in **Windows Settings → System → Display**. Press **F11** to see the whole aquarium in one window and again to return to all screens.
+
+![A continuous Halo Rift aquarium across the same three simulated displays](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.23.0/Xenarium-Panoramic.png)
+
+These images combine in-game captures from three offscreen windows. If motion slows, try **75% render scale**. The Windows screen saver follows your saved display mode.
+
+### Individual Intelligence
 
 [Follow Lyra through Halo Rift](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.22.0/Xenarium-0.22.0.mp4). About five seconds in, watch her sweep into a wide circuit. Sailfins can choose gentler lanes after a hard swim. Halo drifters remember quiet pockets of water, and a pair of scouts can slip away from a Prism shoal before regrouping.
 
@@ -92,7 +106,7 @@ Open the same **Xenarium.exe** each time. It checks GitHub for a newer aquarium,
 Press **Tab → Controls** and scroll down to **Windows**.
 
 - **Add desktop icon** creates a shortcut to the launcher, so it still checks for updates.
-- **Set up screen saver** opens Windows Screen Saver Settings. Select **Xenarium**, choose your wait time, review the sign-in option and click **Apply**. Exit the aquarium before testing the screen saver. Version 0.22.0 shows your last selected environment on one display, runs silently offline and leaves your saves unchanged.
+- **Set up screen saver** opens Windows Screen Saver Settings. Select **Xenarium**, choose your wait time, review the sign-in option and click **Apply**. Exit the aquarium before testing the screen saver. It uses your saved display arrangement, runs silently offline at up to 30 fps and leaves your saves unchanged.
 
 Both actions are optional and add Start menu shortcuts for your Windows user. Keep the folder in place. If you upgraded from an earlier release, the aquarium runs its bundled Windows setup tool from this folder when you choose either action.
 
@@ -109,12 +123,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Xenarium-Windows-x64.zip
 A match confirms your copy is identical to the uploaded ZIP. To check for malware, right-click the ZIP and the extracted folder and choose **Show more options → Scan with Microsoft Defender**, or use your own antivirus. [Windows scanning instructions](https://support.microsoft.com/en-gb/windows/experience/scan-an-item-with-windows-security)
 
 <details>
-<summary>Checks for Xenarium 0.22.0 for Windows</summary>
+<summary>Checks for Xenarium 0.23.0 for Windows</summary>
 
-DeltaWerks scanned the extracted [0.22.0 Windows release](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.22.0) locally with Microsoft Defender. Defender reported no threats. This result applies to that copy and scan. It does not guarantee safety.
+DeltaWerks scanned the [0.23.0 Windows ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.23.0) and its extracted files locally with Microsoft Defender. Defender reported no threats. This result applies to those copies and scans. It does not guarantee safety.
 
 ```text
-1ce2230621d1f3ee156e7dd0fd657b3ea2ee3a083c8095b7879b4308bb04a5b2
+522e94529d49dc5ce8e0de4234a5ad50173e5a414aa6c449ee9cba51425f926f
 ```
 
 </details>
