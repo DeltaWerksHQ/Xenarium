@@ -1,6 +1,6 @@
 ![DeltaWerks Xenarium — a living alien aquarium for Windows, shown in Halo Rift](Xenarium-header.jpg)
 
-[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch the reef in motion](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.21.0/Xenarium-Reef-Signals.mp4) · [Player guide](Guide.md)
+[**Download Xenarium for Windows x64**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip) · [Watch the reef in motion](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.24.0/Xenarium-Reef-Gatherings.mp4) · [Player guide](Guide.md)
 
 **Xenarium is a living alien aquarium and Windows screen saver.** Its residents remember their neighbors, build tiny stone sculptures and answer each other with flashes of light.
 

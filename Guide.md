@@ -55,6 +55,12 @@ Press **H** for Habitat, then choose **Blank slate → Apply**. This clears the 
 
 In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand below them, Pip gathers stones, builds sculptures and sometimes falls asleep beside his work. Move a stone and watch what he does next.
 
+### Reef Gatherings
+
+[Watch the arch in Halo Rift](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.24.0/Xenarium-Reef-Gatherings.mp4). Solace pauses overhead while Wisp and The Shimmer watch. Rune sleeps straight through it. In an [earlier recording of Rune’s stonework](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.24.0/Xenarium-Stonework.mp4), the mason draws a crowd of his own.
+
+When at least three residents linger together with a clear view, press **G → Residents** and compare their **Living history** entries. A familiar neighbor can make a resident more willing to join in next time.
+
 ### Individual Intelligence
 
 [Follow Lyra through Halo Rift](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.22.0/Xenarium-0.22.0.mp4). About five seconds in, watch her sweep into a wide circuit. Sailfins can choose gentler lanes after a hard swim. Halo drifters remember quiet pockets of water, and a pair of scouts can slip away from a Prism shoal before regrouping.
@@ -123,12 +129,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Xenarium-Windows-x64.zip
 A match confirms your copy is identical to the uploaded ZIP. To check for malware, right-click the ZIP and the extracted folder and choose **Show more options → Scan with Microsoft Defender**, or use your own antivirus. [Windows scanning instructions](https://support.microsoft.com/en-gb/windows/experience/scan-an-item-with-windows-security)
 
 <details>
-<summary>Checks for Xenarium 0.23.0 for Windows</summary>
+<summary>Checks for Xenarium 0.24.0 for Windows</summary>
 
-DeltaWerks scanned the [0.23.0 Windows ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.23.0) and its extracted files locally with Microsoft Defender. Defender reported no threats. This result applies to those copies and scans. It does not guarantee safety.
+DeltaWerks scanned the [0.24.0 Windows ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.24.0) and its extracted files locally with Microsoft Defender. Defender reported no threats. This result applies to those copies and scans. It does not guarantee safety.
 
 ```text
-522e94529d49dc5ce8e0de4234a5ad50173e5a414aa6c449ee9cba51425f926f
+0aea9dd8bf759325c11656af0e3fdddc05845868b3d51d69b332f60d7e43bc66
 ```
 
 </details>
