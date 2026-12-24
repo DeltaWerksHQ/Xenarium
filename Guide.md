@@ -55,6 +55,15 @@ Press **H** for Habitat, then choose **Blank slate → Apply**. This clears the 
 
 In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand below them, Pip gathers stones, builds sculptures and sometimes falls asleep beside his work. Move a stone and watch what he does next.
 
+### Thornback and Ghostveil
+
+Press **G → Species**, select either resident and choose **Add to tank**. You can keep your current reef. Both species are optional.
+
+- **Thornback** is a mantis shrimp. Leave loose stone slabs and open sand near a spare shell or arch. Select your mantis shrimp under **Residents** and choose **Watch**. Look for one eye swiveling toward a stone as the folded arms feel along its edge.
+- **Ghostveil** is a translucent relative of the sailfin. Look for the lights behind its ribs and the two featherlike sensors under its jaw. They spread when Ghostveil slows for a turn and stream back as it picks up speed.
+
+[Watch both residents in Halo Rift (27 seconds)](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.25.1/Xenarium-Mantis.mp4). A disturbance two seconds in shows Thornback's tail flick. The residents choose their own paths and move the stones themselves.
+
 ### Reef Gatherings
 
 [Watch the arch in Halo Rift](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.24.0/Xenarium-Reef-Gatherings.mp4). Solace pauses overhead while Wisp and The Shimmer watch. Rune sleeps straight through it. In an [earlier recording of Rune’s stonework](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.24.0/Xenarium-Stonework.mp4), the mason draws a crowd of his own.
@@ -129,12 +138,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Xenarium-Windows-x64.zip
 A match confirms your copy is identical to the uploaded ZIP. To check for malware, right-click the ZIP and the extracted folder and choose **Show more options → Scan with Microsoft Defender**, or use your own antivirus. [Windows scanning instructions](https://support.microsoft.com/en-gb/windows/experience/scan-an-item-with-windows-security)
 
 <details>
-<summary>Checks for Xenarium 0.24.0 for Windows</summary>
+<summary>Checks for Xenarium 0.25.1 for Windows</summary>
 
-DeltaWerks scanned the [0.24.0 Windows ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.24.0) and its extracted files locally with Microsoft Defender. Defender reported no threats. This result applies to those copies and scans. It does not guarantee safety.
+DeltaWerks scanned the [0.25.1 Windows ZIP](https://github.com/DeltaWerksHQ/Xenarium/releases/tag/v0.25.1) and its extracted files locally with Microsoft Defender. Defender reported no threats. This result applies to those copies and scans. It does not guarantee safety.
 
 ```text
-0aea9dd8bf759325c11656af0e3fdddc05845868b3d51d69b332f60d7e43bc66
+57c30dac1207880a930710620de2ba927acf53549491ad56091cc47de837cf85
 ```
 
 </details>
