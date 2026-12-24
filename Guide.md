@@ -57,7 +57,7 @@ In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember
 
 ### Thornback and Ghostveil
 
-Press **G → Species**, select either resident and choose **Add to tank**. You can keep your current reef. Both species are optional.
+Find both under **Lifeforms → Species**.
 
 - **Thornback** is a mantis shrimp. Leave loose stone slabs and open sand near a spare shell or arch. Select your mantis shrimp under **Residents** and choose **Watch**. Look for one eye swiveling toward a stone as the folded arms feel along its edge.
 - **Ghostveil** is a translucent relative of the sailfin. Look for the lights behind its ribs and the two featherlike sensors under its jaw. They spread when Ghostveil slows for a turn and stream back as it picks up speed.
@@ -123,7 +123,7 @@ Press **Tab → Controls** and scroll down to **Windows**.
 - **Add desktop icon** creates a shortcut to the launcher, so it still checks for updates.
 - **Set up screen saver** opens Windows Screen Saver Settings. Select **Xenarium**, choose your wait time, review the sign-in option and click **Apply**. Exit the aquarium before testing the screen saver. It uses your saved display arrangement, runs silently offline at up to 30 fps and leaves your saves unchanged.
 
-Both actions are optional and add Start menu shortcuts for your Windows user. Keep the folder in place. If you upgraded from an earlier release, the aquarium runs its bundled Windows setup tool from this folder when you choose either action.
+Both actions are optional and add Start menu shortcuts for your Windows user. Keep the folder in place.
 
 To change update checks, close the aquarium. Select **Xenarium.exe** beside **Read me.txt**, hold **Shift** and press **Enter**. Change the checkbox in Windows options and choose **Save and open**. For an offline first launch, create an empty file named `offline.txt` beside the launcher.
 
