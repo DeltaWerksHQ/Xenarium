@@ -8,16 +8,17 @@
 
 1. Download [**Xenarium-Windows-x64.zip**](https://github.com/DeltaWerksHQ/Xenarium/releases/latest/download/Xenarium-Windows-x64.zip). Choose **Extract All** and pick a folder you can write to.
 2. Open the **Xenarium** folder and double-click **Xenarium.exe** beside **Read me.txt**. Keep the folder together.
-3. Press **Tab** for the controls. Try **Lifeforms** to meet the residents or **Habitat** to rearrange the reef.
+3. Press **Tab** to open the sidebar. Choose **Keys** for shortcuts, **Lifeforms** to meet the residents or **Habitat** to rearrange the reef.
 
-Xenarium runs on 64-bit Windows PCs with modern 3D graphics and .NET Framework 4.8. The Windows executables do not carry a publisher certificate yet. Windows may show an unfamiliar publisher warning. Keep your security protections on. [Check the download](#check-the-download) before opening if you have any concerns.
+Xenarium runs on 64-bit Windows PCs with modern 3D graphics and .NET Framework 4.8. In 0.25.19 the launcher, screen saver and aquarium are signed by **DeltaWerks LLC**. [Check the download](#check-the-download) for verification steps.
 
 | Key | In the aquarium |
 | --- | --- |
 | **Tab** | Show or hide the panel |
 | **G** | Open Lifeforms |
 | **H** | Open Habitat |
-| **W** | Follow the reef mason, or a strider if there’s no mason |
+| **W** | Follow a walker or return to the aquarium view |
+| **F** | Call a needle fry for Thornback in Open Reef or Halo Rift |
 | **M** | Mute or restore water ambience |
 | **F11** | Switch between a window and full screen |
 
@@ -53,14 +54,14 @@ Press **H** for Habitat, then choose **Blank slate → Apply**. This clears the 
 
 ## Meet the residents
 
-In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand below them, Pip gathers stones, builds sculptures and sometimes falls asleep beside his work. Move a stone and watch what he does next.
+In **Open Reef**, trace a gentle gesture at the glass and see how Luma and Ember greet you. On the sand, Pip gathers loose stones to build a home. Watch where he carries his next stone.
 
 ### Thornback and Ghostveil
 
 Find both under **Lifeforms → Species**.
 
-- **Thornback** is a mantis shrimp. Leave loose stone slabs and open sand near a spare shell or arch. Select your mantis shrimp under **Residents** and choose **Watch**. Look for one eye swiveling toward a stone as the folded arms feel along its edge.
-- **Ghostveil** is a translucent relative of the sailfin. Look for the lights behind its ribs and the two featherlike sensors under its jaw. They spread when Ghostveil slows for a turn and stream back as it picks up speed.
+- **Thornback** stalks glowing needle fry in Open Reef and Halo Rift. Choose **Lifeforms → Residents**, select Thornback and choose **Watch**. Press **F** to call a fry, or wait for one to swim in on its own. If the fry escapes, watch Thornback search for it. Glass Tank stays enclosed.
+- **Ghostveil** blends into the water. Look for the dim lights inside its body, then follow the outline of its fins as it banks.
 
 [Watch both residents in Halo Rift (27 seconds)](https://github.com/DeltaWerksHQ/Xenarium/releases/download/v0.25.1/Xenarium-Mantis.mp4). A disturbance two seconds in shows Thornback's tail flick. The residents choose their own paths and move the stones themselves.
 
